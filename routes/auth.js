@@ -5,7 +5,6 @@ const jwt = require("jsonwebtoken");
 const { User } = require("../models");
 
 // Run once to create your client's admin account, then remove or protect this route
-/*
 router.post("/register", async (req, res) => {
   try {
     const { email, password } = req.body;
@@ -16,7 +15,6 @@ router.post("/register", async (req, res) => {
     res.status(400).json({ error: err.message });
   }
 });
-*/
 
 // Client Login
 router.post("/login", async (req, res) => {
